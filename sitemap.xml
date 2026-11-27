@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://akram-laamache.me/fr/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/en/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/fr/studio/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/studio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/studio/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/en/studio/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/studio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/studio/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/fr/engine/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/engine/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/engine/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/en/engine/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/engine/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/engine/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/fr/a-propos/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/a-propos/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/about/" />
+</url>
+<url>
+<loc>https://akram-laamache.me/en/about/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://akram-laamache.me/fr/a-propos/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://akram-laamache.me/en/about/" />
+</url>
+</urlset>
